@@ -1,0 +1,38 @@
+# Shared Git ignores for both SDR laptops
+# Python caches and local virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Editor / operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# SDR sample captures and other large generated IQ data
+*.c64
+*.cf32
+*.cs16
+*.iq
+*.iq16
+
+# Generated portability runtime (never commit a local Python installation)
+runtime/
+radioconda_runtime_win64.zip
+
+# Compiled distribution artifacts
+build/
+dist/
+*.exe
+*.spec
